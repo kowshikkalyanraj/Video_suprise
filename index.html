@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>🎂 Happy Birthday!</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Background Music -->
+  <audio id="bgMusic" src="music.mp3" loop></audio>
+
+  <!-- Confetti Canvas -->
+  <canvas id="confetti"></canvas>
+
+  <!-- Floating Hearts -->
+  <div class="hearts"></div>
+
+  <!-- Welcome Screen -->
+  <div class="container">
+    <h1 class="title">Happy birthday ragni 💖</h1>
+    <p class="subtitle">I have a little surprise for you!</p>
+    <button id="revealBtn"> Touch cheyu kadha🎈</button>
+  </div>
+
+  <!-- Surprise Section -->
+  <div class="surprise hidden">
+    <h2 class="message typewriter">🎂 happy birthday captain cool😎🫶🫂 🎂</h2>
+    <p class="text">Oye birthday girl!
+Don’t worry about your age… still you look like a 12th class student 😂
+Stay cute, with your buggalu 💖💕</p>
+    <button id="showPicsBtn">Show Our Memories 📸</button>
+
+    <!-- Photo Gallery -->
+    <div class="gallery hidden">
+      <div class="carousel">
+      </div>
+      <button id="videoBtn">button kottu🎬</button>
+    </div>
+
+    <!-- Video Section -->
+    <div class="video hidden">
+      <video controls width="400">
+        <source src="video.mp4" type="video/mp4">
+      </video>
+      <p class="final-text"> We promised “no sugar”… but birthday rules are different 😜🍰
+You’re far away, but cake pampisthey tini break istam 😂
+Happy Birthday my favorite fitness Trainer😆💪</p>
+      <button id="replayBtn">malla cudala ante 🔁</button>
+    </div>
+  </div>
+
+  <!-- Confetti Library -->
+  <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
